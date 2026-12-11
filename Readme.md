@@ -1,5 +1,11 @@
 # MetaGen Blacklist
 
+![Update Blacklist](https://github.com/smi-falcon/MetaGen-Blacklist/actions/workflows/update-blacklist.yml/badge.svg?branch=main)
+![Domains](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsmi-falcon%2FMetaGen-Blacklist%2Fmain%2Fstats.json&query=%24.domains&label=domains&color=blue)
+![Reduced](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsmi-falcon%2FMetaGen-Blacklist%2Fmain%2Fstats.json&query=%24.reduced&label=reduced&color=blue)
+![Sources](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsmi-falcon%2FMetaGen-Blacklist%2Fmain%2Fstats.json&query=%24.sources&label=sources&color=green)
+![Updated](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsmi-falcon%2FMetaGen-Blacklist%2Fmain%2Fstats.json&query=%24.updated&label=updated&color=lightgrey)
+
 ## Описание
 
 Ежедневно обновляемый чёрный список доменов рекламы и трекеров для блокировщиков рекламы в форматах Hosts, Adblock/AdGuard, DNSmasq, Unbound, RPZ, Privoxy, DualServer, FQDN, IPv6 и сжатых вариантах.
@@ -26,20 +32,20 @@
 | Формат | Описание | Ссылка |
 | :--- | :--- | :--- |
 | **Hosts** | Классический формат `0.0.0.0 domain` | [Blacklist_hosts.txt](https://raw.githubusercontent.com/smi-falcon/MetaGen-Blacklist/refs/heads/main/Blacklist_hosts.txt) |
-| **IPv6** | То же, но через `::` для IPv6 | [Blacklist_ipv6.txt](https://raw.githubusercontent.com/smi-falcon/MetaGen-Blacklist/refs/heads/main/Blacklist_ipv6.txt) |
+| **IPv6** | `0.0.0.0 domain` и `:: domain` для каждого домена | [Blacklist_ipv6.txt](https://raw.githubusercontent.com/smi-falcon/MetaGen-Blacklist/refs/heads/main/Blacklist_ipv6.txt) |
 
 ### Для браузерных блокировщиков
 
 | Формат | Описание | Ссылка |
 | :--- | :--- | :--- |
 | **Adblock / AdGuard** | Для uBlock Origin, AdGuard, AdBlock Plus | [Blacklist_adblock.txt](https://raw.githubusercontent.com/smi-falcon/MetaGen-Blacklist/refs/heads/main/Blacklist_adblock.txt) |
-| **Privoxy** | Формат `{ +block }` для Privoxy | [Blacklist_privoxy.txt](https://raw.githubusercontent.com/smi-falcon/MetaGen-Blacklist/refs/heads/main/Blacklist_privoxy.txt) |
+| **Privoxy** | Список `domain`, `*.domain` для `blockfile` | [Blacklist_privoxy.txt](https://raw.githubusercontent.com/smi-falcon/MetaGen-Blacklist/refs/heads/main/Blacklist_privoxy.txt) |
 
 ### Для DNS-серверов
 
 | Формат | Описание | Ссылка |
 | :--- | :--- | :--- |
-| **DNSmasq** | `server=/domain/` | [Blacklist_dnsmasq.txt](https://raw.githubusercontent.com/smi-falcon/MetaGen-Blacklist/refs/heads/main/Blacklist_dnsmasq.txt) |
+| **DNSmasq** | `address=/domain/` | [Blacklist_dnsmasq.txt](https://raw.githubusercontent.com/smi-falcon/MetaGen-Blacklist/refs/heads/main/Blacklist_dnsmasq.txt) |
 | **Unbound** | `local-zone: "domain" always_nxdomain` | [Blacklist_unbound.txt](https://raw.githubusercontent.com/smi-falcon/MetaGen-Blacklist/refs/heads/main/Blacklist_unbound.txt) |
 | **RPZ** | Response Policy Zone (BIND, PowerDNS) | [Blacklist_rpz.txt](https://raw.githubusercontent.com/smi-falcon/MetaGen-Blacklist/refs/heads/main/Blacklist_rpz.txt) |
 | **DualServer** | Для DualServer DNS/DHCP | [Blacklist_dualserver.txt](https://raw.githubusercontent.com/smi-falcon/MetaGen-Blacklist/refs/heads/main/Blacklist_dualserver.txt) |
@@ -81,6 +87,7 @@ MetaGen-Blacklist/
 ├── Blacklist_ipv6.txt
 ├── Blacklist_compressed.txt
 ├── Blacklist_ipv6_compressed.txt
+├── stats.json
 ├── License.md
 └── Readme.md
 ```
