@@ -14,14 +14,16 @@ USER_AGENT = (
 )
 
 SOURCES = [
-    "https://adaway.org/hosts.txt",
     "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
     "https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/wildcard/multi-onlydomains.txt",
     "https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/hosts.txt",
     "https://raw.githubusercontent.com/sjhgvr/oisd/main/domainswild_small.txt",
+    "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt",
     "https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt",
     "https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV.txt",
     "https://raw.githubusercontent.com/kboghdady/youTube_ads_4_pi-hole/master/black.list",
+    "https://gitlab.com/quidsup/notrack-blocklists/-/raw/master/trackers.hosts",
+    "https://gitlab.com/quidsup/notrack-blocklists/-/raw/master/malware.hosts",
     "https://gitlab.com/AuroraOSS/AppWarden/-/raw/master/hosts/warden_trackers.txt",
     "https://gitlab.com/nobodysu/spyware-hosts/raw/master/lists/android-basic.txt",
 ]
