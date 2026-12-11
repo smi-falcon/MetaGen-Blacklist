@@ -1,5 +1,5 @@
 # Title: MetaGen reduced fqdn blacklist
-# Last modified: 11 Dec 2026 15:48 UTC
+# Last modified: 11 Dec 2026 18:46 UTC
 # Expires: 1 day
 # Author: smi-falcon
 # Homepage: https://github.com/smi-falcon/MetaGen-Blacklist
