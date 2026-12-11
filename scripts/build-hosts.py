@@ -1,4 +1,5 @@
 import gzip
+import json
 import os
 import re
 import sys
@@ -169,6 +170,9 @@ def main():
     with open(tmp_path, "w", encoding="utf-8", newline="\n") as file:
         file.write(build_output(sorted_domains))
     os.replace(tmp_path, OUTPUT)
+    with open("stats.json", "w", encoding="utf-8", newline="\n") as file:
+        json.dump({"sources": f"{sources_ok}/{len(SOURCES)}"}, file, ensure_ascii=False)
+        file.write("\n")
     print(
         f"Written {OUTPUT}: {len(sorted_domains)} unique domains "
         f"from {sources_ok}/{len(SOURCES)} sources",
