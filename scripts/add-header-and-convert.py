@@ -1,3 +1,4 @@
+import json
 import sys
 from datetime import datetime, timezone
 
@@ -147,6 +148,31 @@ def to_ipv6_compressed(domains, chunk=9):
     return result
 
 
+def read_stats_base():
+    try:
+        with open("stats.json", "r", encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {}
+
+
+def write_stats(domains, pruned):
+    base = read_stats_base()
+    now = datetime.now(timezone.utc)
+    payload = {
+        "domains": len(domains),
+        "reduced": len(pruned),
+        "sources": base.get("sources", "0/0"),
+        "updated": (
+            f"{now.year:04d}-{now.month:02d}-{now.day:02d}"
+            f"T{now.hour:02d}:{now.minute:02d}Z"
+        ),
+    }
+    with open("stats.json", "w", encoding="utf-8", newline="\n") as f:
+        json.dump(payload, f, ensure_ascii=False)
+        f.write("\n")
+
+
 def main():
     domains = read_domains(SOURCE)
     if not domains:
@@ -162,6 +188,7 @@ def main():
     write_output("IPv6", to_ipv6(domains), len(domains))
     write_output("Compressed", to_compressed(domains), len(domains))
     write_output("IPv6 Compressed", to_ipv6_compressed(domains), len(domains))
+    write_stats(domains, pruned)
 
 
 if __name__ == "__main__":
