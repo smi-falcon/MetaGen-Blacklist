@@ -1,5 +1,5 @@
 # Title: MetaGen compressed blacklist
-# Last modified: 11 Dec 2026 10:41 UTC
+# Last modified: 11 Dec 2026 13:20 UTC
 # Expires: 1 day
 # Author: smi-falcon
 # Homepage: https://github.com/smi-falcon/MetaGen-Blacklist
