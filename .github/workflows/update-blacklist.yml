@@ -46,10 +46,11 @@ jobs:
           for f in Blacklist_*.txt; do
             test -s "$f"
           done
+          test -s stats.json
 
       - name: Commit and push changes
         uses: stefanzweifel/git-auto-commit-action@v7
         with:
           commit_message: 'chore: update blacklist [skip ci]'
-          file_pattern: 'Blacklist_*.txt'
+          file_pattern: 'Blacklist_*.txt stats.json'
           push_options: '--force-with-lease'
