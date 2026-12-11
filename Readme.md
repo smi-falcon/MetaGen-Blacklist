@@ -19,11 +19,12 @@
 Используемые блок-листы:
 
 | | | |
-| :--- | :--- | :--- |
+| :---: | :---: | :---: |
 | ✅ **StevenBlack Unified** | ✅ **HaGeZi's Multi Normal** | ✅ **1Hosts Lite** |
-| ✅ **OISD Small** | ✅ **Scam Blocklist** | ✅ **NoCoin** |
-| ✅ **SmartTV** | ✅ **YouTube Ads** | ✅ **NoTrack Trackers** |
-| ✅ **NoTrack Malware** | ✅ **AppWarden Trackers** | ✅ **nobodysu Android** |
+| ✅ **OISD Small** | ✅ **AWAvenue Ads Rule** | ✅ **Scam Blocklist** |
+| ✅ **NoCoin** | ✅ **SmartTV** | ✅ **YouTube Ads** |
+| ✅ **NoTrack Trackers** | ✅ **NoTrack Malware** | ✅ **AppWarden Trackers** |
+| | ✅ **nobodysu Android** | |
 
 ## Ссылки
 
